@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NEXBAR</string>
+    <string name="app_subtitle">Mobile Security Toolkit</string>
+    <string name="developer_credit">Developed by Motadev</string>
+    <string name="footer_brand">NEXBAR · Developed by Motadev</string>
+    <string name="welcome_title">Welcome to NEXBAR</string>
+    <string name="welcome_description">Your mobile workspace for web diagnostics, request analysis, encoding and security research.</string>
+    <string name="jwt_warning">Decoded only. Signature not verified.</string>
+</resources>

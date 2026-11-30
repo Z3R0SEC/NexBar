@@ -1,0 +1,6 @@
+{
+  "name": "NEXBAR",
+  "description": "Mobile Security Toolkit for web diagnostics, HTTP request analysis, encoding, cryptography, and security research. Developed by Motadev.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
